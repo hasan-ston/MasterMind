@@ -1,0 +1,8 @@
+red
+ylw
+grn
+blu
+blk
+wht
+pnk
+org
